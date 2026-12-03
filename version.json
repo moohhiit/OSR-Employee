@@ -1,5 +1,6 @@
 {
-  "version": "2.2.1",
-  "apkUrl": "https://github.com/moohhiit/OSR-Employee/releases/download/v2.2.1/OSREmployee",
-  "releaseNotes": ""
+  "version": "2.3.0",
+  "apkUrl": "https://github.com/moohhiit/OSR-Employee/releases/download/v2.3.0/OSREmployee",
+  "releaseNotes": "Update UI and New Login Feature",
+  "sha256": "ceecf003fe0de6e2a92673da9fdf3cd4e4f85af6051bdd1290603b9288e3bee9"
 }
